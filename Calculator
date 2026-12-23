@@ -1,0 +1,25 @@
+number1 = 158
+number2 = 197
+
+print("Addition:", number1 + number2)
+print("Subtraction:", number1 - number2)
+print("Multiplication:", number1 * number2)
+print("Division:", number1 / number2)
+
+
+# Simple Python Calculator
+
+number1 = float(input("Enter the first number: "))
+number2 = float(input("Enter the second number: "))
+
+# Mathematical operations
+addition = number1 + number2
+subtraction = number1 - number2
+multiplication = number1 * number2
+division = number1 / number2
+
+# Display results
+print("Addition:", addition)
+print("Subtraction:", subtraction)
+print("Multiplication:", multiplication)
+print("Division:", division)
